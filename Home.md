@@ -15,3 +15,4 @@ Follow these steps to install the SQL functions:
 # Usage
 ARI includes a command line interface ARI-CLI used to create and publish the action items for a given application. 
 
+![](https://github.com/CAST-Extend/com.castsoftware.uc.ari/blob/master/img/cli.jpg)
