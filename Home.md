@@ -12,23 +12,6 @@ Follow these steps to install the SQL functions:
 4. Open the updated database.sql file.
 5. Click on the Execute Query button to install the SQL functions in the central schema.
 
-#Usage
+# Usage
 ARI includes a command line interface ARI-CLI used to create and publish the action items for a given application. 
-
-usage: ari [OPTION] -host <HOST> -central_db <CENTRAL_DB> -password
-           <PASSWORD>
-
- -central_db <arg>   CAST Central Database to be reviewed
- -database <arg>     Database Name
- -generate           Generate Action Items
- -hf <arg>           List of one or more health factors or "all"
-                     possible health factors:  changablity, efficiency,
-                     transferability, security, robustness
- -host <arg>         Database Host
- -limit <arg>        Limit number of action items - default 50
- -list               List Action Items
- -password <arg>     Database User Password
- -port <arg>         Database Port
- -publish            Publish Action Items
- -user <arg>         Database User Id
 
