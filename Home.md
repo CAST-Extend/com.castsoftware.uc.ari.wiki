@@ -36,14 +36,15 @@ This plugin is actively being uses at
 * Broadridge with AIP v8.2.5 
 
 ## 3.2 Installation Instructions
-ARI consists of a set of SQL functions and an MS-Excel based console to trigger these SQL functions. These SQL functions need to be installed in the central base of each application where ARI needs to be implemented. 
+ARI consists of a set of SQL functions a command line interface and Jenkins hpi to trigger these SQL functions. These SQL functions need to be installed in a special schema, cast_xapp_tools. 
 
 Follow these steps to install the SQL functions:
-1. Open the database.sql file in a text editor such as, Notepad++. 
-2. Update line 1 in the file from set search_path=[NAME_OF_YOUR_CENTRAL] to the actual name of the application’s central schema in CSS, as in, fsw_8_central and save the file.
-3. Open pgAdmin and then open the SQL Editor in pgAdmin. 
-4. Open the updated database.sql file.
-5. Click on the Execute Query button to install the SQL functions in the central schema.
+1. If it does not exist create the cast_xapp_tools schema with operator rights
+2. Open the database.sql file in a text editor such as, Notepad++. 
+3. Update line 1 in the file from set search_path=[NAME_OF_YOUR_CENTRAL] to the actual name of the application’s central schema in CSS, as in, fsw_8_central and save the file.
+4. Open pgAdmin and then open the SQL Editor in pgAdmin. 
+5. Open the updated database.sql file.
+6. Click on the Execute Query button to install the SQL functions in the central schema.
 
 # 4. How to Use
 ARI includes a command line interface ARI-CLI used to create and publish the action items for a given application. 
