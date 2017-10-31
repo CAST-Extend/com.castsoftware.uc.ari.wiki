@@ -30,11 +30,6 @@ The following table gives the list of CAST AIP configurations where the Extensio
 ## 2.2 Other Technology Compatibility
 N/A
 
-## 2.3 Recent Implementation
-This plugin is actively being uses at 
-* BNYM with CAST AIP v8.0.2 and 
-* Broadridge with AIP v8.2.5 
-
 ## 3.2 Installation Instructions
 ARI consists of a set of SQL functions a command line interface and Jenkins hpi to trigger these SQL functions. These SQL functions need to be installed in a special schema, cast_xapp_tools. 
 
