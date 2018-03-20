@@ -9,12 +9,11 @@ ARI (**A**utomated **R**ecommendations for **I**mprovement) is an automated list
 It is fully integrated with the CED/AED and generates an action plan in CAST API and is designed to ease remediation of violations in AIP analysis by proposing a set of pre-selected improvement opportunities. Additionally, it also provides an option to then automatically extract the action plan items and upload to an issue management system, such as JIRA, which can then be integrated into the application developers’ IDE.
 This document provides information about installing and implementing ARI in your environment.
 
-## 1.1 Version
-
-The table below indicates the current version of the Extension and history of versions.  
-* Version: 1.0.0 
-* Date:  October 24, 2017
-* Key Notes: Initial Public Release 
+## 1.1 Release History 
+| Version  | Author | Description |
+| ----- | -------------------- | --------- |
+| 1.0.0 | Nevin Kaplan | Initial Version |
+| 1.1.0 | Nevin Kaplan | Updated database installation script |
 
 ## 1.2 Use Cases
 Automatically generate CAST action items allowing the user to review then publish to the application portals (CED and/or AED)
